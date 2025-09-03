@@ -1,0 +1,10 @@
+base\BaseTest.class
+org\sample\mavensample\App.class
+tests\SlideValidationTest.class
+pages\MensJacketsPage.class
+pages\NewsFeaturesPage.class
+tests\NewsFeaturesTest.class
+utils\FileUtils.class
+utils\ExpectedTitles.class
+pages\HomePage.class
+tests\JacketsDataTest.class
